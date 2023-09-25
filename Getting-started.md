@@ -8,6 +8,21 @@ To get started with the Windows Community Toolkit, you can follow these steps:
 git clone --recurse-submodules https://github.com/CommunityToolkit/Windows.git
 ```
 The folder will contain a `tooling` and `components` folder. The latter contains all the individual Toolkit components.
+
+***
+
+#### Editing a component
+In an existing component folder, you can run `OpenSolution.bat` to generate the `.sln`:
+
+```ascii
+cd *path of your component*
+
+.\OpenSolution.bat
+```
+The .sln` will open automatically, and contains the source project (component code), samples project (samples and documentation) and tests project (for all tests).
+<img width="284" alt="image" src="https://github.com/CommunityToolkit/Windows/assets/9866362/08a45175-1761-4674-b5af-e926c4a4dd6a">  
+You can test your component code by adding it to a sample, and use the different startup projects to test it on UWP, WinAppSDK or Uno.
+
 ***
 
 #### Running the sample app
@@ -40,20 +55,6 @@ cd components
 dotnet new ctk-component -n MyExperimentNameHere
 ```
 This will generate a new component folder that contains `src`, `samples` and `tests` folders.
-
-***
-
-#### Editing a component
-In an existing component folder, you can run `OpenSolution.bat` to generate the `.sln`:
-
-```ascii
-cd *path of your component*
-
-.\OpenSolution.bat
-```
-The .sln` will open automatically, and contains the a source project (component code), samples project (samples and documentation) and tests project (for all tests).  
-<img width="284" alt="image" src="https://github.com/CommunityToolkit/Windows/assets/9866362/08a45175-1761-4674-b5af-e926c4a4dd6a">  
-You can test your component code by adding it to a sample, and use the different startup projects to test it on UWP, WinAppSDK or Uno.
 
 ***
 
