@@ -1,5 +1,3 @@
-# Adding a Sample to the Sample App
-
 This document describes how to add a new sample page for a new control you want to add to the toolkit.
 
 ## How it works

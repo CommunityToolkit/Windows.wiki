@@ -1,6 +1,4 @@
-# Install Tooling
-
-## Required
+## Prerequisites
 ### [Install Visual Studio](https://visualstudio.microsoft.com/downloads)
 Install Visual Studio 2022 and up.
 
@@ -19,7 +17,7 @@ Install Visual Studio 2022 and up.
 ## Optional
  - [XAML Styler VS Extension](https://marketplace.visualstudio.com/items?itemName=TeamXavalon.XAMLStyler): formats XAML source code based on a set of styling rules.
 
-# Clone Repo
+## Clone Repo
 > **Warning:** Try not to clone the repo into any location where the path is already significantly long. There is a windows an existing MAX path issue with windows (Files on paths longer than 256 cannot be found be the build tool chain). Within the project there are paths of 190 characters, so the shorter the base directory the better.
 
 ```

@@ -1,4 +1,4 @@
-# Things to Consider before Submitting an Issue
+## Things to Consider before Submitting an Issue
 
 * Please make certain to reproduce the issue. With a clear repro steps and sufficient information about your scenario, we'll be able to confirm and resolve your issue more easily. It is essential to identify the issue and gather more data to be certain if it is a bug or not.
 

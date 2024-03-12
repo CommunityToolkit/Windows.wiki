@@ -1,6 +1,3 @@
-# Join-the-Toolkit-Organization
-
-
 The Windows Community Toolkit (WCT) team is always encouraging new talent and hard work to lead by example and inspire the community to expand. In the WCT each member is highly encouraged toward bringing change and to lead by example.
 
 Making a difference in the community can be as simple as evangelizing WinUI or .NET apps for Windows and the Community Toolkit, enhancing the toolkit itself to help sustain their projects & others, or helping innovating on new ideas. All the creativity, contribution, and input are valued.

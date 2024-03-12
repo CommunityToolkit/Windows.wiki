@@ -1,5 +1,3 @@
-# Testing
-
 The Community Toolkit makes it easy to test your components.
 
 Each component is templated with a `./tests/` folder which contains a shared project which can handle both Unit Tests and UI tests. This project is equipped with a [source-generator enhanced set of tools](https://github.com/CommunityToolkit/Tooling-Windows-Submodule/tree/main/CommunityToolkit.Tooling.TestGen) that does the heavy lifting for you.

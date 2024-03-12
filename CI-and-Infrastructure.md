@@ -1,4 +1,3 @@
-# CI Pipeline
 [GitHub Actions](https://github.com/CommunityToolkit/Windows/actions) run our CI pipeline.
 
 Our configuration is found in the standard location for GitHub Actions, [./.github/workflows/build.yml](https://github.com/CommunityToolkit/Windows/blob/main/.github/workflows/build.yml). See this file for detailed job configuration and steps.
