@@ -5,28 +5,6 @@ The Community Toolkit has a variety of ways to test out new features or fixes ah
 
 🐉 **Note:** With any of these previews there are APIs, controls, or features which may change or be removed before the final release. They are intended to make it easier for developers to provide feedback on them ahead of time so we can gauge interest or ensure they cover a broad range of scenarios before we ship them. When upgrading between versions of packages in preview may contain breaking changes, a package may stop being updated, or change names/location. Ensure you accept these risks when integrating these previews into your software.
 
-## How to add a Feed to Visual Studio
-
-In order to use a NuGet feed, you need to add it to your Visual Studio configuration. This is most easily accessed from the NuGet Package Manager available when right-clicking on your project and selecting `Manage NuGet Packages...`:
-
-![Manage NuGet Packages](images/NuGet/manage-nuget-packages.png)
-
-On the page that opens, you can go to the feed options by clicking on the `Settings` gear icon in the top-right:
-
-![Settings Button](images/NuGet/nuget-package-manager-settings-button.png)
-
-Then, you can add your desired feed (see info on feeds below) as a new feed option with the `+` (plus) button:
-
-![NuGet Feed Options Dialog](images/NuGet/options-nuget-feed.png)
-
-⚠ Don't forget to press the `Update` button after changing the text fields with the feed `Name` and `Source`. Then, click `OK`.
-
-That will allow you to select it as a feed location to search for packages in the top-right dropdown, for instance:
-
-![NuGet Feed Dropdown](images/NuGet/feed-select-dropdown.png)
-
-Voila! ✨ You can now go to the `Browse` tab and discover the preview packages which await you.
-
 ## Available Preview Feeds
 
 We have a number of public NuGet feeds hosted from our Azure DevOps pipeline. These are not found by default when searching the main NuGet server from within Visual Studio. You must add alternate [Package sources](https://docs.microsoft.com/nuget/consume-packages/install-use-packages-visual-studio#package-sources), as we described above, within the Visual Studio settings or if sharing within a team/project setup [packageSources](https://docs.microsoft.com/nuget/reference/nuget-config-file#packagesources) within a `nuget.config` file.
@@ -56,6 +34,28 @@ That said, the Pull Request feed is a great feed to help other developers test a
 ![Expanded PR Checks with Build Number](images/Preview-Packages-PR-Checks.png)
 
 📝 Note, the package in the feed will have a '.g' replacing the '+' seen in this visual for the PR. [See Nerdbank Docs here](https://github.com/dotnet/Nerdbank.GitVersioning/blob/master/doc/dotnet.md).
+
+## How to add a Feed to Visual Studio
+
+In order to use a NuGet feed, you need to add it to your Visual Studio configuration. This is most easily accessed from the NuGet Package Manager available when right-clicking on your project and selecting `Manage NuGet Packages...`:
+
+![Manage NuGet Packages](images/NuGet/manage-nuget-packages.png)
+
+On the page that opens, you can go to the feed options by clicking on the `Settings` gear icon in the top-right:
+
+![Settings Button](images/NuGet/nuget-package-manager-settings-button.png)
+
+Then, you can add your desired feed (see info on feeds below) as a new feed option with the `+` (plus) button:
+
+![NuGet Feed Options Dialog](images/NuGet/options-nuget-feed.png)
+
+⚠ Don't forget to press the `Update` button after changing the text fields with the feed `Name` and `Source`. Then, click `OK`.
+
+That will allow you to select it as a feed location to search for packages in the top-right dropdown, for instance:
+
+![NuGet Feed Dropdown](images/NuGet/feed-select-dropdown.png)
+
+Voila! ✨ You can now go to the `Browse` tab and discover the preview packages which await you.
 
 ### ~~WinUI 3 Previews~~ (Archive)
 
