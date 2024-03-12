@@ -12,8 +12,8 @@
 
 ### Usage
 
-* [[Sample App]] 📱
 * [[Getting Started]] 🙌
+* [[Sample App]] 📱
 * [[NuGet Packages]] 📦
 * [[Preview Packages]] 🌙
 * [[Toolkit Labs]] 🧪
@@ -34,12 +34,12 @@
 
 ### Development/Testing
 
-* [[Quick Start]] ⚡
 * [[Required Dependencies]] 📌
-* [[Coding Style and Conventions]] ⚖
-* [[Testing]] 🧪
+* [[Quick Start]] ⚡
 * [[Sample Development]] 📱
+* [[Testing]] 🧪
 * [[Accessibility Guideline]] ♿
+* [[Coding Style and Conventions]] ⚖
 * [[Building XAML Controls]] 🎛
 * [[CI and Infrastructure]] 👾
 
