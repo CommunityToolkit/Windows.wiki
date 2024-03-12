@@ -1,7 +1,8 @@
+The Community Toolkit Labs is a place for rapidly prototyping ideas and gathering community feedback.
 
-# 🧪 Let's Experiment Together! 👩‍🔬👨‍🔬
+It is an incubation space where the developer community can work together to rapidly prototype new ideas without worrying about final quality gates and ship cycles.
 
-Community Toolkit Labs is a place for rapidly prototyping ideas and gathering community feedback. It is an incubation space where the developer community can come together to work on new ideas before thinking about _final quality gates_ and _ship cycles_. Developers can focus on the scenarios and usage of their features before finalizing docs, samples, and tests required to ship a complete idea within the Toolkit.
+The quicker dev loop in Labs allow for focus on scenarios and usage of features before finalizing all the docs, samples, and tests required to ship a finished idea within the Toolkit.
 
 ## 🔬 Current Experiments
 
