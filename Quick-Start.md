@@ -23,3 +23,11 @@ Install Visual Studio 2022 and up.
 ```
 git clone --recurse-submodules https://github.com/CommunityToolkit/Windows.git
 ```
+
+## Generate solution
+
+Ensure that MSBuild is on your PATH, then run `GenerateAllSolution.bat` from the root directory. When solution generation is complete, Visual Studio will open automatically with the solution loaded.
+
+## Build and go
+
+With the desired platform selected as the startup project, you're ready to build components and samples, run tests, or build and deploy the gallery app for the Community Toolkit.
