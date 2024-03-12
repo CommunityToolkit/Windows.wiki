@@ -1,0 +1,5 @@
+If this is your first time contributing to the Windows Community Toolkit and do not have advanced level programming experience, we have got you covered :boom: WCT has a list of [good first issues](https://github.com/CommunityToolkit/Windows/labels/good%20first%20issue) that can be a great entryway to find and fix any issues that best fit your expertise or technical background.
+
+Feeling Pro? Besides solving any [issues](https://github.com/CommunityToolkit/Windows/issues) that you find suitable and may fit your understanding there are also some issues that are labeled as [help wanted](https://github.com/CommunityToolkit/Windows/labels/help%20wanted). The level of complexity in this list of issues can vary but if you have an advanced level of experience you can also jump in to solve these issues.
+
+Remember, your feedback and contributions improve and strengthen the toolkit for everyone who uses it. Open collaboration means leveraging the unique strengths, contributions, and experiences of each community member, and it makes the Community Toolkit more reliable and useful for everyone.
