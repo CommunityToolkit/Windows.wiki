@@ -12,11 +12,11 @@ The following is a partial list of known things which are not included in this r
 - **DropShadowPanel** – has been replaced by our own Attached Shadows in the Extensions and Media package.
 - **Expander** – is [part of WinUI](https://learn.microsoft.com/en-us/windows/apps/design/controls/expander) now.
 - **InAppNotification** – has been replaced by the `StackedNotificationsBehavior` in our Behaviors package to build on top of the platform `InfoBar` control.
-- **MarkdownTextBlock** – had a custom Markdown Parser and couldn't be properly ported because of this. However, we've worked with the community to build a replacement in WCT Labs based on the excellent Markdig library, and this is available from the [Labs Preview Feed](https://github.com/CommunityToolkit/Windows/wiki/Preview-Packages) feed.
+- **MarkdownTextBlock** – had a custom Markdown Parser and couldn't be properly ported because of this. However, we've worked with the community to build a replacement in WCT Labs based on the excellent Markdig library, and this is available from the [Labs Preview Feed](https://github.com/CommunityToolkit/Windows/wiki/Preview-Packages).
 - **Menu** – is part of WinUI now, see [MenuBar](https://learn.microsoft.com/en-us/windows/apps/design/controls/menus#create-a-menu-bar).
 - **Notification helpers** – have migrated to the Windows App SDK, see their documentation [here](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/notifications/app-notifications/) to get started. Direct issues to the [WindowsAppSDK repository](https://github.com/microsoft/WindowsAppSDK).
 - **RadialGradientBrush** – is [part of WinUI](https://learn.microsoft.com/en-us/windows/winui/api/microsoft.ui.xaml.media.radialgradientbrush?view=winui-2.8) now.
-- **RadialProgressBar** – This is part of WinUI now, see [ProgressRing documentation and set IsIndeterminate to false.](https://learn.microsoft.com/windows/apps/design/controls/progress-controls#progressring---determinate)
+- **RadialProgressBar** – is part of WinUI now, see [ProgressRing documentation and set IsIndeterminate to false.](https://learn.microsoft.com/windows/apps/design/controls/progress-controls#progressring---determinate)
 - **XAML Islands Helpers** – The tooling in this repository is no longer maintained. XAML Islands is part of the Windows App SDK and shipped in v1.4. Direct issues to the WindowsAppSDK.
 
 ## Migration Notes 🚚
