@@ -2,7 +2,7 @@
 
 Following are the ways you can utilize Discussions platform: 
 
-- A great way to explore different options in the toolkit is searching or answering questions that are posed in the [Questions & Help]https://github.com/CommunityToolkit/Windows/discussions/categories/q-a) section.
+- A great way to explore different options in the toolkit is searching or answering questions that are posed in the [Questions & Help](https://github.com/CommunityToolkit/Windows/discussions/categories/q-a) section.
 
 - Contribute towards feature or ideas mentioned in the [Ideas]( https://github.com/CommunityToolkit/Windows/discussions/categories/ideas) section. 
 
