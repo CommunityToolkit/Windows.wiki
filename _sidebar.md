@@ -42,6 +42,7 @@
 * [[Coding Style and Conventions]] ⚖
 * [[Building XAML Controls]] 🎛
 * [[CI and Infrastructure]] 👾
+* [[Migration Guide from v7 to v8]]
 
 ### Project Structure
 
