@@ -44,7 +44,7 @@ The package names have been aligned, while UWP and WinUI 3 had to remain in sepa
 
 We've cleaned things up for you, and we've kept it simple enough that you can find-and-replace your way to the new packages.
 
-In in 8.x, the namespaces between UWP and WinAppSdk were merged, and the redundant `*.UI.*` in our package names was removed.
+In 8.x, the namespaces between UWP and WinAppSdk were merged, and the redundant `*.UI.*` in our package names was removed.
 
 - If you're on **UWP**, update all toolkit usings and xmlns from `Microsoft.Toolkit.Uwp.UI.*` to the new `CommunityToolkit.WinUI.*` namespace.
 - If you're on **WinAppSdk / WinUI 3**, update all toolkit usings and xmlns from `CommunityToolkit.WinUI.UI.*` to the new `CommunityToolkit.WinUI.*` namespace.
@@ -105,7 +105,7 @@ The Uno Platform "polyfills" many Windows APIs, but not all. Some components (li
 In cases like this, we would rather disable the package for Uno than to enable it and have it not work. To fill these functional gaps, we encourage seeking or helping to build an Uno-compatible alternative.
 
 In limited cases, packages may have partial support for Uno where the TargetFramework is enabled but not all Toolkit code is expected to work out of the box.
-- The only package in this scenario is right now is [Animations](https://github.com/CommunityToolkit/Windows/tree/main/components/Animations/src), which has a special [FrameworkLayer](https://github.com/CommunityToolkit/Windows/blob/main/components/Animations/src/Enums/FrameworkLayer.cs#L18) abstraction that enables `AnimationBuilder` and `CustomAnimation` on Uno-powered MultiTargets, but doesn't extend to `ImplicitAnimationSet` or Connected Animations. See [#319](https://github.com/CommunityToolkit/Windows/issues/319) for tracking.
+- The only package in this scenario right now is [Animations](https://github.com/CommunityToolkit/Windows/tree/main/components/Animations/src), which has a special [FrameworkLayer](https://github.com/CommunityToolkit/Windows/blob/main/components/Animations/src/Enums/FrameworkLayer.cs#L18) abstraction that enables `AnimationBuilder` and `CustomAnimation` on Uno-powered MultiTargets, but doesn't extend to `ImplicitAnimationSet` or Connected Animations. See [#319](https://github.com/CommunityToolkit/Windows/issues/319) for tracking.
 
 The majority of controls are supported on all platforms, as this is the default.
 
