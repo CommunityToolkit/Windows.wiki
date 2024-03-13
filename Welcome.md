@@ -8,7 +8,7 @@ If you require guidance using the toolkit or building for it, our team is availa
 
 ### Getting Started
 
-See [Getting started](Getting-started.md) to get started with the Windows Community Toolkit. This guide will help you to understand the process of cloning the repository, editing a component, running the sample app, and creating a new component.
+See [Getting started](https://github.com/CommunityToolkit/Windows/wiki/Getting-started) to get started with the Windows Community Toolkit. This guide will help you to understand the process of cloning the repository, editing a component, running the sample app, and creating a new component.
 
 ### Feedback and Requests
 Please use [GitHub Issues](https://github.com/CommunityToolkit/Windows/issues) for bug reports and enhancements. For new feature requests, see [Community Toolkit Labs](https://github.com/CommunityToolkit/Labs-Windows).
