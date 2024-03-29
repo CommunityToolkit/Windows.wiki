@@ -1,4 +1,4 @@
-To update the https://toolkitlabs.dev/ website with the latest WebAssembly:
+To update the https://toolkitlabs.dev/ website with the latest WebAssembly changes:
 
 ### Collect the components
 1. ToolkitLabs.dev is built from the https://github.com/CommunityToolkit/Windows repository. Clone this locally.
@@ -20,4 +20,4 @@ To update the https://toolkitlabs.dev/ website with the latest WebAssembly:
 ### Deploy the Wasm app
 
 1. Before proceeding, make sure the Wasm app looks and behaves as expected by running the [`dotnet serve`](https://github.com/natemcmaster/dotnet-serve) tool and testing it in the browser.
-2. Push your new branch to github and open a PR in the ToolkitLabs.dev repository. Merging to main will deploy it to https://toolkitlabs.dev.
+2. Push your new branch to github and open a PR in the [CommunityToolkit/ToolkitLabs.dev](https://github.com/CommunityToolkit/ToolkitLabs.dev) repo. Merging to main will deploy it to https://toolkitlabs.dev.
