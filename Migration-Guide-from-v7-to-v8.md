@@ -25,6 +25,22 @@ The following is a partial list of known things which are not included in this r
 
 🔥🐉 Note: Mixing and matching these new 8.0 packages with existing Windows Community Toolkit 7.x packages, especially UI controls, can lead to issues with the namespace changes and dependencies on common code (like the Visual Tree extensions). If there’s something that we haven’t yet ported but you need, open a discussion to let us know or claim it and contribute!
 
+Most UI controls have their own package now under `CommunityToolkit.<Uwp|WinUI>.Controls.*` (see next section below); we’re working to have a meta package again, but do not have one at this time.
+
+For individual grouped control packages of 7.x, you can find the following changes:
+
+- From Controls.Core:
+  - DropShadowPanel has been replaced with Attached Shadows in the Extensions and Media packages.
+  - InAppNotification is now the StackedNotificationsBehavior for WinUI’s InfoBar in the Behaviors package.
+  - Menu is part of WinUI now, see MenuBar.
+  - RadialProgressBar is part of WinUI’s ProgressRing now, IsIndeterminate=“False”.
+- From Controls.Layout:
+  - Expander is part of WinUI now.
+  - GridSplitter is part of the Sizers package, it’s also been entirely re-written, but with defaults should look/behave the same, if not better!
+  - “Headered” controls are part of the HeaderedControls package, HeaderedItemsControl now uses ItemsPresenter‘s Header and Footer new, Orientation has been removed, customize the ItemsPanel instead.
+- For parts of the Uwp/WinUI and Uwp/WinUI.UI packages, look for our Collections, Converters, Extensions, Helpers, and Triggers packages.
+
+Other controls either have their own package or have not been migrated yet. [Search and then open a discussion](https://github.com/CommunityToolkit/Windows/discussions) if you need assistance.
 
 ### Dual packages for UWP and WinUI 🎭
 
