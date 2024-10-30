@@ -2,6 +2,6 @@ It is critical to understand the kind of questions you might have. Since Windows
 
 Though, there may be a much better chance of getting your question answered on [Stack Overflow](https://stackoverflow.com/questions/tagged/windows-community-toolkit) where questions should be tagged with the tag `windows-community-toolkit`.
 
-You can also contact the Community Toolkit team directly and chat with community members about the project in our [UWP Community Discord](https://discord.gg/zBA5aCn) channel.
+You can also contact the Community Toolkit team directly and chat with community members about the project in our [Windows App Community Discord](https://discord.gg/zBA5aCn) channel.
 
 If there is any question related to missing documentation, please file an issue instead at [Microsoft Docs](https://github.com/MicrosoftDocs/WindowsCommunityToolkitDocs/issues/new) 📝

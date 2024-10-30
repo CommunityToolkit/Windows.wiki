@@ -15,7 +15,7 @@ Please use [GitHub Issues](https://github.com/CommunityToolkit/Windows/issues) f
 
 For general questions and support, please use [Stack Overflow](https://stackoverflow.com/questions/tagged/windows-community-toolkit) where questions should be tagged with the tag `windows-community-toolkit`.
 
-You can also chat with Community Toolkit maintainers or other community members in our [UWP Community Discord channel](https://discord.gg/zBA5aCn).
+You can also chat with Community Toolkit maintainers or other community members in our [Windows App Community Discord channel](https://discord.gg/zBA5aCn).
 
 ### About Windows Community Toolkit
 

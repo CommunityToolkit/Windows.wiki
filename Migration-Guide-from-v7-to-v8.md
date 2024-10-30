@@ -129,4 +129,4 @@ If you find a package that doesn't work as expected on Uno, please open an issue
 
 ## Migration trouble?
 
-If you're having trouble migrating, open a discussion or issue on GitHub and we'll help you out. We're also available in the [UWP Community Discord](https://gitter.im/WindowsCommunityToolkit/community) for real-time help.
+If you're having trouble migrating, open a discussion or issue on GitHub and we'll help you out. We're also available in the [Windows App Community Discord](https://gitter.im/WindowsCommunityToolkit/community) for real-time help.
