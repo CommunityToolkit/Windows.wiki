@@ -2,7 +2,7 @@
 ### [Install Visual Studio](https://visualstudio.microsoft.com/downloads)
 Install Visual Studio 2022 and up.
 
-### Install Visual Studio deps
+### Install Visual Studio dependencies
 1. Run "Visual Studio Installer"
 2. Select "Modify" on "Visual Studio"
 3. Check ".NET desktop development"
