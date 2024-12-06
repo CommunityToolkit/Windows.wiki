@@ -4,7 +4,7 @@ Install Visual Studio 2022 and up.
 
 ### Install Visual Studio deps
 1. Run "Visual Studio Installer"
-2. Select "Modify" on visual studio "Visual Studio"
+2. Select "Modify" on "Visual Studio"
 3. Check ".NET desktop development"
 4. Check "Universal Windows Platform development"
 5. Under "Installation details/Universal Windows Platform development" 
