@@ -2,7 +2,7 @@
 
 ### About Windows Community Toolkit
 
-* [[Home]] 🏠 
+* [[Home]] 🏠
 * [[Welcome]] 🙏
 * [[Principles]] ☑️
 * [[Roadmap]] 🗺
@@ -27,6 +27,7 @@
 * [[Help Wanted]] 🙋
 * [[Bug Fixes]] 🐛
 * [[Feature Requests]] 📫
+* [[Component Quality Evaluation]] 🔮
 * [[Create and Submit PullRequest]] 🚀
 * [[Documentation]] 📝
 * [[Review PR]] 📖
