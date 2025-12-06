@@ -1,5 +1,3 @@
-# Component Quality Evaluation
-
 When evaluating or improving a component, check the expectations for each area you're working in. Each area lists what to look for across user experience (UX), developer experience (DX), and maintainability (MX).
 
 ---
