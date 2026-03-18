@@ -8,6 +8,7 @@ The following is a partial list of known things which are not included in this r
 
 - **AdaptiveGridView** – has been superseded by [UniformGridLayout](https://learn.microsoft.com/en-us/windows/apps/design/controls/items-repeater#uniformgridlayout) for ItemsRepeater.
 - **DataGrid** – is a project of its own with over 30k lines of code. This was originally contributed by the WinUI team to get feedback temporarily, but work never continued. There's a leaner and more flexible [DataTable experiment](https://github.com/CommunityToolkit/Labs-Windows/discussions/415) started over in [Windows Community Toolkit Labs](https://github.com/CommunityToolkit/Labs-Windows), feel free to contribute if it meets your needs.
+  - For more advanced scenarios, checkout the community [WinUI.TableView](https://github.com/w-ahmad/WinUI.TableView) project.
   - You can safely use the 7.x DataGrid alongside the newer 8.x packages, as it has no dependencies on the toolkit itself.
 - **DropShadowPanel** – has been replaced by our own Attached Shadows in the Extensions and Media package.
 - **Expander** – is [part of WinUI](https://learn.microsoft.com/en-us/windows/apps/design/controls/expander) now.
